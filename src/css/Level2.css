@@ -1,0 +1,100 @@
+/* Level 2 - Hashing Styles */
+
+.level2-back-link {
+  margin-bottom: 20px;
+  color: var(--text-muted);
+}
+
+.level2-list {
+  line-height: 1.8;
+}
+
+.level2-divider {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 40px 0;
+}
+
+/* Interactive Lab Section */
+.level2-lab-container {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.level2-lab-title {
+  margin-top: 0;
+  color: var(--btc-orange);
+}
+
+.level2-lab-intro {
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Input Section */
+.level2-input-section {
+  margin: 20px 0;
+}
+
+.level2-input-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.level2-input-field {
+  width: 100%;
+  padding: 15px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  font-size: 1.1rem;
+  outline: none;
+}
+
+.level2-input-field::placeholder {
+  color: #666;
+}
+
+/* Output Section */
+.level2-output-section {
+  margin: 20px 0;
+}
+
+.level2-output-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.level2-hash-output {
+  padding: 15px;
+  background: #0a0a0a;
+  color: #00d1b2;
+  font-family: monospace;
+  word-break: break-all;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+/* Mission Box */
+.level2-mission-box {
+  background: rgba(247, 147, 26, 0.1);
+  padding: 15px;
+  border-radius: 8px;
+  border-left: 4px solid var(--btc-orange);
+}
+
+.level2-mission-list {
+  margin: 10px 0 0 20px;
+  font-size: 0.9rem;
+  color: #ddd;
+}
+
+/* Section Spacing */
+.level2-section-title {
+  margin-top: 40px;
+}

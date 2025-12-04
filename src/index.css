@@ -1,0 +1,139 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap');
+
+:root {
+    --bg-color: #111111;
+    --card-bg: #1e1e1e;
+    --text-main: #ffffff;
+    --text-muted: #a0a0a0;
+    --btc-orange: #F7931A;
+    --success: #00d1b2;
+    --line-color: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* CONTAINER GENERALE */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 60px 0;
+}
+
+h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 10px; }
+.subtitle { color: var(--text-muted); font-size: 1.1rem; }
+
+/* TIMELINE (HOME) */
+.timeline {
+    position: relative;
+    padding: 20px 0;
+}
+
+/* La linea verticale */
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px; /* Posizione linea */
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--line-color);
+    z-index: 0;
+}
+
+.level-card {
+    background: var(--card-bg);
+    margin-bottom: 20px;
+    margin-left: 60px; /* Spazio per l'icona */
+    padding: 20px;
+    border-radius: 12px;
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border: 1px solid transparent;
+}
+
+.level-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+    border-color: #333;
+}
+
+/* Pallino sulla timeline */
+.level-status {
+    position: absolute;
+    left: -50px; /* Allineato con la linea */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background: var(--card-bg);
+    border: 2px solid var(--line-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    z-index: 1;
+}
+
+/* Stati dei livelli */
+.locked { opacity: 0.5; pointer-events: none; filter: grayscale(1); }
+.active .level-status { border-color: var(--btc-orange); color: var(--btc-orange); box-shadow: 0 0 10px rgba(247, 147, 26, 0.3); }
+.completed .level-status { background: var(--success); border-color: var(--success); color: #000; }
+
+/* PAGINA LEZIONE (LEVEL 1) */
+.lesson-content {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 16px;
+    margin-top: 20px;
+}
+
+.lesson-content h2 { color: var(--btc-orange); margin-top: 30px; margin-bottom: 15px; }
+.lesson-content p { margin-bottom: 20px; color: #ddd; font-size: 1.1rem; }
+.lesson-content ul { margin-left: 20px; margin-bottom: 20px; color: #ddd; }
+.lesson-content li { margin-bottom: 10px; }
+
+.quote {
+    font-style: italic;
+    border-left: 4px solid var(--btc-orange);
+    padding-left: 20px;
+    margin: 30px 0;
+    color: var(--text-muted);
+}
+
+.btn-next {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    background: var(--btc-orange);
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 40px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-next:hover { background: #d67b0e; }
